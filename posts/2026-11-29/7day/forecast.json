@@ -1,0 +1,87 @@
+{
+  "start": "2026-11-30",
+  "end": "2026-12-06",
+  "days": [
+    {
+      "date": "2026-11-30",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 12,
+      "low_c": 6,
+      "rain_chance_pct": 28,
+      "rain_mm": 0.4
+    },
+    {
+      "date": "2026-12-01",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 11,
+      "low_c": 9,
+      "rain_chance_pct": 76,
+      "rain_mm": 0.9
+    },
+    {
+      "date": "2026-12-02",
+      "code": 61,
+      "label": "Light rain",
+      "high_c": 12,
+      "low_c": 9,
+      "rain_chance_pct": 78,
+      "rain_mm": 10.5
+    },
+    {
+      "date": "2026-12-03",
+      "code": 53,
+      "label": "Drizzle",
+      "high_c": 10,
+      "low_c": 8,
+      "rain_chance_pct": 32,
+      "rain_mm": 3.9
+    },
+    {
+      "date": "2026-12-04",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 9,
+      "low_c": 6,
+      "rain_chance_pct": 1,
+      "rain_mm": 0.1
+    },
+    {
+      "date": "2026-12-05",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 6,
+      "low_c": 5,
+      "rain_chance_pct": 2,
+      "rain_mm": 0.2
+    },
+    {
+      "date": "2026-12-06",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 7,
+      "low_c": 3,
+      "rain_chance_pct": 4,
+      "rain_mm": 0.0
+    }
+  ],
+  "animation": {
+    "frame_count": 56,
+    "first": "2026-11-30T00:00",
+    "last": "2026-12-06T21:00",
+    "peak_rain_mm_h": 2.98,
+    "peak_rain_at": "2026-12-02T21:00",
+    "temp_min": -0.6,
+    "temp_max": 13.4,
+    "temp_scale": [
+      -2.0,
+      15.0
+    ],
+    "rain_scale_max": 3.0,
+    "bytes": 1134132,
+    "duration_s": 10.5,
+    "fps": 6,
+    "frames": 63
+  }
+}
