@@ -1,0 +1,107 @@
+{
+  "start": "2026-12-03",
+  "end": "2026-12-12",
+  "low_confidence_from": "2026-12-10",
+  "days": [
+    {
+      "date": "2026-12-03",
+      "code": 61,
+      "label": "Light rain",
+      "high_c": 12,
+      "low_c": 10,
+      "rain_chance_pct": 97,
+      "rain_mm": 2.6,
+      "lower_confidence": false
+    },
+    {
+      "date": "2026-12-04",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 11,
+      "low_c": 8,
+      "rain_chance_pct": 3,
+      "rain_mm": 0.2,
+      "lower_confidence": false
+    },
+    {
+      "date": "2026-12-05",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 10,
+      "low_c": 7,
+      "rain_chance_pct": 0,
+      "rain_mm": 0.1,
+      "lower_confidence": false
+    },
+    {
+      "date": "2026-12-06",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 8,
+      "low_c": 7,
+      "rain_chance_pct": 12,
+      "rain_mm": 1.0,
+      "lower_confidence": false
+    },
+    {
+      "date": "2026-12-07",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 7,
+      "low_c": 4,
+      "rain_chance_pct": 7,
+      "rain_mm": 0.0,
+      "lower_confidence": false
+    },
+    {
+      "date": "2026-12-08",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 10,
+      "low_c": 5,
+      "rain_chance_pct": 14,
+      "rain_mm": 0.0,
+      "lower_confidence": false
+    },
+    {
+      "date": "2026-12-09",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 10,
+      "low_c": 7,
+      "rain_chance_pct": 25,
+      "rain_mm": 0.0,
+      "lower_confidence": false
+    },
+    {
+      "date": "2026-12-10",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 6,
+      "low_c": 3,
+      "rain_chance_pct": 25,
+      "rain_mm": 0.0,
+      "lower_confidence": true
+    },
+    {
+      "date": "2026-12-11",
+      "code": 3,
+      "label": "Cloudy",
+      "high_c": 4,
+      "low_c": -1,
+      "rain_chance_pct": 22,
+      "rain_mm": 0.0,
+      "lower_confidence": true
+    },
+    {
+      "date": "2026-12-12",
+      "code": 0,
+      "label": "Clear",
+      "high_c": 3,
+      "low_c": -2,
+      "rain_chance_pct": 8,
+      "rain_mm": 0.0,
+      "lower_confidence": true
+    }
+  ]
+}
