@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-08",
+  "towns": [
+    {
+      "name": "Ashford",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 8,
+      "low_c": 4,
+      "rain_chance_pct": 56,
+      "rain_mm": 0.2,
+      "wind_mph": 6,
+      "gusts_mph": 11
+    },
+    {
+      "name": "Canterbury",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 8,
+      "low_c": 3,
+      "rain_chance_pct": 56,
+      "rain_mm": 0.3,
+      "wind_mph": 7,
+      "gusts_mph": 14
+    },
+    {
+      "name": "Maidstone",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 9,
+      "low_c": 4,
+      "rain_chance_pct": 50,
+      "rain_mm": 0.2,
+      "wind_mph": 7,
+      "gusts_mph": 14
+    },
+    {
+      "name": "Tunbridge Wells",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 8,
+      "low_c": 3,
+      "rain_chance_pct": 51,
+      "rain_mm": 0.4,
+      "wind_mph": 7,
+      "gusts_mph": 14
+    },
+    {
+      "name": "Folkestone",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 8,
+      "low_c": 5,
+      "rain_chance_pct": 52,
+      "rain_mm": 0.1,
+      "wind_mph": 8,
+      "gusts_mph": 15
+    },
+    {
+      "name": "Margate",
+      "code": 51,
+      "label": "Light drizzle",
+      "high_c": 8,
+      "low_c": 3,
+      "rain_chance_pct": 52,
+      "rain_mm": 0.1,
+      "wind_mph": 10,
+      "gusts_mph": 17
+    }
+  ],
+  "county_average": {
+    "code": 51,
+    "label": "Light drizzle",
+    "high_c": 8,
+    "low_c": 4,
+    "rain_chance_pct": 53,
+    "rain_mm": 0.2,
+    "wind_mph": 8,
+    "gusts_mph": 14
+  },
+  "periods": [
+    {
+      "name": "Morning",
+      "hours": "06:00-12:00",
+      "code": 3,
+      "label": "Cloudy",
+      "temp_c": 6,
+      "temp_range_c": [
+        4,
+        7
+      ],
+      "rain_chance_pct": 2
+    },
+    {
+      "name": "Afternoon",
+      "hours": "12:00-18:00",
+      "code": 3,
+      "label": "Cloudy",
+      "temp_c": 7,
+      "temp_range_c": [
+        4,
+        9
+      ],
+      "rain_chance_pct": 2
+    },
+    {
+      "name": "Evening",
+      "hours": "18:00-24:00",
+      "code": 3,
+      "label": "Cloudy",
+      "temp_c": 6,
+      "temp_range_c": [
+        5,
+        8
+      ],
+      "rain_chance_pct": 56
+    }
+  ],
+  "second_image": "gfs",
+  "gfs": {
+    "kent_mslp_hpa": 1033.7,
+    "kent_precip_rate_mm_h": 0.0,
+    "has_snow": false,
+    "centres": [],
+    "model": "NOAA GFS 0.25\u00b0",
+    "run_utc": "2026-12-08T00:00Z",
+    "forecast_hour": 12,
+    "valid_utc": "2026-12-08T12:00Z",
+    "valid_local": "2026-12-08T12:00:00+00:00",
+    "source": "NOMADS",
+    "credit": "Data: NOAA GFS"
+  },
+  "gfs_loop": null,
+  "satellite": null,
+  "credits": [
+    "Data: Open-Meteo",
+    "Data: NOAA GFS"
+  ],
+  "warnings": []
+}
