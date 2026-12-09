@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "gfs_loop": {
+    "window": "Morning 08:00\u201312:00",
+    "start_local": "2026-12-09T08:00:00+00:00",
+    "end_local": "2026-12-09T12:00:00+00:00",
+    "run_utc": "2026-12-09T00:00Z",
+    "source": [
+      "NOMADS"
+    ],
+    "frames": [
+      {
+        "valid_local": "2026-12-09T08:00:00+00:00",
+        "forecast_hour": 8
+      },
+      {
+        "valid_local": "2026-12-09T09:00:00+00:00",
+        "forecast_hour": 9
+      },
+      {
+        "valid_local": "2026-12-09T10:00:00+00:00",
+        "forecast_hour": 10
+      },
+      {
+        "valid_local": "2026-12-09T11:00:00+00:00",
+        "forecast_hour": 11
+      },
+      {
+        "valid_local": "2026-12-09T12:00:00+00:00",
+        "forecast_hour": 12
+      }
+    ],
+    "frame_seconds": 0.9,
+    "last_frame_seconds": 2.0,
+    "mp4": {
+      "bytes": 602153,
+      "duration_s": 11.2,
+      "passes": 2,
+      "fps": 10,
+      "size": [
+        1080,
+        1350
+      ]
+    },
+    "gif": {
+      "made": true,
+      "bytes": 346709
+    },
+    "isobar_levels_hpa": [
+      992,
+      1040
+    ],
+    "snow_legend": false,
+    "credit": "Data: NOAA GFS",
+    "seconds_taken": 7.6
+  },
+  "credits": [
+    "Data: NOAA GFS"
+  ],
+  "warnings": []
+}
